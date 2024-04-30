@@ -1,10 +1,11 @@
+## UI schema
 ![ui_editor_overview](https://github.com/Alkapivo/visu-project/assets/22237843/dff40fbb-fc80-448f-ac7f-9e8108ef6867)
-## Legend
+## Legend for `UI schema`
 | Name | Description | Keyboard shortcuts |
-|-|-|-|
-| 1. Title bar | In this panel, we can manage the project and UI rendering using either the button or keyboard shortcuts. On the left, there are buttons for creating a new project, saving the currently open project, and loading a project from disk. In the middle, the visu-project version is displayed. On the right, there are buttons for showing/hiding UI elements and toggling between fullscreen and windowed mode. | <ul><li>`CTRL + N` - new track</li><li>`CTRL + O` - open track</li><li>`CTRL + S` - save track</li><li>`F1` - show/hide **2. Event inspector** and **3. Template editor** panel</li><li>`F2` - show/hide **4. Timeline** panel</li><li>`F3` - show/hide **6. Brush editor** panel</li><li>`F4` - show/hide **5. Track control** panel</li><li>`F5` - enable/disable UI renderer</li></ul>|
-| 2. Event inspector | | |
-| 3. Template editor | | |
-| 4. Timeline | | |
-| 5. Track control | | |
-| 6. Brush editor | | |
+|-|-|:-----------|
+| **1. Title bar** | In this panel, we can manage the project and UI rendering using either the button or keyboard shortcuts.<br/><br/>On the left, there are buttons for creating a new project, saving the currently open project, and loading a project from disk. In the middle, the visu-project version is displayed. On the right, there are buttons for showing/hiding UI elements and toggling between fullscreen and windowed mode. | <ul><li>`CTRL + N` - new track</li><li>`CTRL + O` - open track</li><li>`CTRL + S` - save track</li><li>`F1` - show/hide **2. Event inspector** and **3. Template editor** panel</li><li>`F2` - show/hide **4. Timeline** panel</li><li>`F3` - show/hide **6. Brush editor** panel</li><li>`F4` - show/hide **5. Track control** panel</li><li>`F5` - enable/disable UI renderer</li></ul>|
+| **2. Event inspector** | Here you can modify the properties of the currently selected event on the timeline. You can select an event using the `Select` tool by left-clicking on the event. You can deselect an event using the `Select` tool by clicking on an empty area on the timeline.<br/><br/>The blue panel titled `Event inspector` contains a triangle icon and a toggle switch. The triangle allows you to invoke the event to preview its behavior. The toggle switch allows you to collapse the panel. | <ul><li>`I` - preview selected event</li></ul>|
+| **3. Template editor** | Here we manage all the templates that are later applied in brushes. More about templates can be found here. **TODO LINK** | N/A |
+| **4. Timeline** | It allows adding or removing channels and placing, modifying, or removing events on individual channels. More about the timeline can be found here. **TODO LINK** |<ul><li>`B` - **Brush** tool</li><li>`E` - **Erase** tool</li><li>`C` - **Clone** tool</li><li>`S` - **Select** tool</li><li>`+` - zoom timeline in</li><li>`-` - zoom timeline out</li><li>`G` - enable/disable snap to grid</li></ul> |
+| **5. Track control** | Buttons for controlling the current position in the project and the currently selected tool. Additionally, here you will find controls for managing the timeline view and setting *snap to grid*. If `snap` is enabled, events will snap to the lines. | <ul><li>`SPACE` - resume/pause track</li></ul> |
+| **6. Brush editor** | Here we manage all the brushes, which are sorted by category and then type. At the bottom, there is a button to preview the selected brush and to save the properties of the currently edited brush. More about the timeline can be found here. **TODO LINK** | <ul><li>`P` - preview selected brush</li></ul> |
